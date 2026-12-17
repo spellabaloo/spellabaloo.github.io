@@ -1,2 +1,1 @@
-# spellabaloo.github.io
-Spellabaloo: playable web build
+# [spellabaloo.github.io](https://spellabaloo.github.io)
